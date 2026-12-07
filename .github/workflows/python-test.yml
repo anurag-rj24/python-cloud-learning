@@ -27,5 +27,8 @@ jobs:
       - name: Check Python syntax
         run: python -m py_compile website_monitor.py
 
+      - name: Build Docker image
+        run: docker build -t website-monitor .
+
       - name: Run Python application
         run: python website_monitor.py
